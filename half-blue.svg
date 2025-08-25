@@ -1,0 +1,13 @@
+<svg  fill="none" viewBox="120 157 590 239" xmlns="http://www.w3.org/2000/svg">
+  <g filter="url(#Subtract__filter0_f)">
+    <path d="M127 127c.27 132.042 107.394 239 239.499 239 132.106 0 239.23-106.958 239.5-239H127z" fill="#0500FF" fill-opacity=".2"/>
+  </g>
+  <defs>
+    <filter id="Subtract__filter0_f" x=".615" y=".615" width="731.769" height="491.77" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="23.193" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+</svg>
+
